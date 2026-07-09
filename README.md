@@ -1,7 +1,11 @@
 # 💫 About Me:
-I'm **Arya Vispute**, a **20-year-old passionate Computer Engineering student** pursuing my B.Tech at **Fr. Conceicao Rodrigues Institute of Technology (FCRIT), Vashi**, currently maintaining a **9+ CGPA**.I'm a highly enthusiastic tech learner with a strong interest in **Full-Stack Development, UI/UX Design, and AI-powered applications**. I enjoy building impactful products that combine great user experiences with intelligent technology.
+I'm **Arya Vispute**, a **20-year-old passionate Computer Engineering student** pursuing my B.Tech at **Fr. Conceicao Rodrigues Institute of Technology (FCRIT), Vashi**, currently maintaining a **9+ CGPA**.
 
-My expertise spans **Frontend Development, Backend Development, Database Management, and Product Design**, and I am continuously expanding my knowledge in **Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, and emerging technologies**.I actively participate in **hackathons, competitions, and innovative projects**, as I enjoy solving real-world problems, collaborating with teams, and learning through hands-on experience.
+I'm a highly enthusiastic tech learner with a strong interest in **Full-Stack Development, UI/UX Design, and AI-powered applications**. I enjoy building impactful products that combine great user experiences with intelligent technology.
+
+My expertise spans **Frontend Development, Backend Development, Database Management, and Product Design**, and I am continuously expanding my knowledge in **Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, and emerging technologies**.
+
+I actively participate in **hackathons, competitions, and innovative projects**, as I enjoy solving real-world problems, collaborating with teams, and learning through hands-on experience.
 
 Currently, I am exploring advanced concepts in **AI, ML, Large Language Models (LLMs), Cloud Technologies, and scalable software systems**, while continuously improving my development and design skills.
 
