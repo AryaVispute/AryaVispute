@@ -78,49 +78,34 @@
 
 <p>
 <sub><b>AI/ML</b></sub><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=light" height="40" alt="Python, PyTorch, scikit-learn">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/huggingface-dark.svg">
-  <img src="assets/huggingface-light.svg" height="40" alt="Hugging Face">
-</picture>
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=light" height="40" alt="Python, PyTorch, scikit-learn">
+<img src="assets/huggingface-light.svg" height="40" alt="Hugging Face">
 </p>
 
 <p>
 <sub><b>Frontend</b></sub><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=dark">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=light" height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Figma">
-</picture>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=light" height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Figma">
 </p>
 
 <p>
 <sub><b>Backend &amp; data</b></sub><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=dark">
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=light" height="40" alt="FastAPI, Node.js, Express, PostgreSQL, Supabase, MongoDB">
-</picture>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=light" height="40" alt="FastAPI, Node.js, Express, PostgreSQL, Supabase, MongoDB">
 </p>
 
 <p>
 <sub><b>Cloud &amp; tools</b></sub><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=dark">
-  <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=light" height="40" alt="AWS, Docker, Git, GitHub Actions, Vercel">
-</picture>
+<img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=light" height="40" alt="AWS, Docker, Git, GitHub Actions, Vercel">
 </p>
 
 ### GitHub stats
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="49%" alt="GitHub stats for AryaVispute: public repos, commits, languages used and year joined">
+  <img src="assets/stats-light.svg" width="400" alt="GitHub stats for AryaVispute: public repos, commits, languages used and year joined">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
-  <img src="assets/langs-light.svg" width="49%" alt="Top languages across AryaVispute's public repos">
+  <img src="assets/langs-light.svg" width="400" alt="Top languages across AryaVispute's public repos">
 </picture>
 
 <div align="center">
