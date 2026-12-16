@@ -76,6 +76,7 @@
 
 ### Tech stack
 
+<p>
 <sub><b>AI/ML</b></sub><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=dark">
@@ -85,24 +86,31 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/huggingface-dark.svg">
   <img src="assets/huggingface-light.svg" height="40" alt="Hugging Face">
 </picture>
+</p>
 
+<p>
 <sub><b>Frontend</b></sub><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=dark">
   <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=light" height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Figma">
 </picture>
+</p>
 
+<p>
 <sub><b>Backend &amp; data</b></sub><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=dark">
   <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=light" height="40" alt="FastAPI, Node.js, Express, PostgreSQL, Supabase, MongoDB">
 </picture>
+</p>
 
+<p>
 <sub><b>Cloud &amp; tools</b></sub><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=dark">
   <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=light" height="40" alt="AWS, Docker, Git, GitHub Actions, Vercel">
 </picture>
+</p>
 
 ### GitHub stats
 
