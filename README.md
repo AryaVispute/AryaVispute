@@ -1,87 +1,127 @@
-# 💫 About Me:
-I'm **Arya Vispute**, a **20-year-old passionate Computer Engineering student** pursuing my B.Tech at **Fr. Conceicao Rodrigues Institute of Technology (FCRIT), Vashi**, currently maintaining a **9+ CGPA**.
+<div align="center">
 
-I'm a highly enthusiastic tech learner with a strong interest in **Full-Stack Development, UI/UX Design, and AI-powered applications**. I enjoy building impactful products that combine great user experiences with intelligent technology.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Hi, I'm Arya 👋 AI/ML · Full-Stack · UI/UX, handwritten on ruled notebook paper">
+</picture>
 
-My expertise spans **Frontend Development, Backend Development, Database Management, and Product Design**, and I am continuously expanding my knowledge in **Artificial Intelligence, Machine Learning, Generative AI, Agentic AI, and emerging technologies**.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Caveat&size=26&duration=3000&pause=1200&color=FFE27A&center=true&vCenter=true&width=520&height=40&lines=Building+AI+tools+that+ship;Full-stack+with+Next.js+%2B+FastAPI;Turning+data+into+products">
+  <img src="https://readme-typing-svg.demolab.com/?font=Caveat&size=26&duration=3000&pause=1200&color=B5442C&center=true&vCenter=true&width=520&height=40&lines=Building+AI+tools+that+ship;Full-stack+with+Next.js+%2B+FastAPI;Turning+data+into+products" alt="Building AI tools that ship · Full-stack with Next.js + FastAPI · Turning data into products">
+</picture>
 
-I actively participate in **hackathons, competitions, and innovative projects**, as I enjoy solving real-world problems, collaborating with teams, and learning through hands-on experience.
+[![Portfolio: aryaaa.in](https://img.shields.io/badge/Portfolio-aryaaa.in-ffe27a?style=flat&labelColor=1f2a44)](https://aryaaa.in)
+[![LinkedIn: connect](https://img.shields.io/badge/LinkedIn-connect-ffe27a?style=flat&labelColor=1f2a44)](https://www.linkedin.com/in/arya-vispute-b8a13b313/)
+[![Resume: PDF](https://img.shields.io/badge/Resume-PDF-ffe27a?style=flat&labelColor=1f2a44)](https://aryaaa.in/resume.pdf)
+[![Email: say hi](https://img.shields.io/badge/Email-say%20hi-ffe27a?style=flat&labelColor=1f2a44)](mailto:aryavispute06@gmail.com)
 
-Currently, I am exploring advanced concepts in **AI, ML, Large Language Models (LLMs), Cloud Technologies, and scalable software systems**, while continuously improving my development and design skills.
+</div>
 
-I'm always excited to connect, collaborate, and contribute to meaningful projects, and I am open to **internship opportunities, research collaborations, and software engineering roles**.
+### About me
 
-### 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arya-vispute-b8a13b313/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://aryaaa.in)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryavispute06@gmail.com)
+- 🎓 B.Tech Computer Engineering @ FCRIT (CGPA 10), specializing in AI/ML
+- 🔭 Currently building AI tools: recommender systems, LLM evaluation, AI-search analytics
+- 💼 Previously: Web Dev Intern @ SleekSky LLC, Data Analyst Intern @ Ascentrik Research
+- 🎨 Creative Head @ AWS Student Builder Group FCRIT · 1st Place, CRYPTEX UI/UX
+- 📫 Open to AI/ML and full-stack internships
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white)
-![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white)
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+### Featured projects
 
-# 📊 GitHub Stats:
-![](https://streak-stats.demolab.com/?user=AryaVispute&theme=tokyonight&hide_border=false)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>AI Visibility Radar</b><br>
+      Measures how often AI models recommend a brand to buyers. Found AeroLeads at <b>1.4% share of voice vs Apollo's 22.4%</b> across 4 AI models. Built at $0.<br>
+      <sub>Next.js · TypeScript · Supabase · OpenRouter · Gemini · Groq</sub><br>
+      <a href="https://radar.aryaaa.in">🔗 Live</a> · <a href="https://github.com/AryaVispute/ai-visibility-radar">📂 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>SkinSense</b><br>
+      An explainable skincare recommender using ingredients and 200K+ reviews. <b>2.5× better than random</b> at matching, with 86.9% sentiment–rating agreement.<br>
+      <sub>Python · scikit-learn · RoBERTa · FastAPI · React</sub><br>
+      <a href="https://skinsense.aryaaa.in">🔗 Live</a> · <a href="https://github.com/AryaVispute/skinsense">📂 Code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>ClariContract</b><br>
+      AI contract analysis: clause classification and risk detection with Longformer, DeBERTa and RAG.<br>
+      <sub>React · FastAPI · PyTorch · Hugging Face · Supabase</sub><br>
+      <a href="https://aryaaa.in/projects/claricontract">📝 Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>Bay Area Health Web</b><br>
+      A CMS-driven, SEO-ready website template platform for healthcare clinics.<br>
+      <sub>React · Tailwind CSS · CMS · SEO</sub><br>
+      <a href="https://aryaaa.in/projects/bay-area-health-web">📝 Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>FlowDo</b><br>
+      A role-based task manager with database-level security, containerized with Docker and Nginx.<br>
+      <sub>React · Supabase · RBAC · Docker · Nginx</sub><br>
+      <a href="https://task-manager-app-black-chi.vercel.app/">🔗 Live</a> · <a href="https://github.com/AryaVispute/task-manager-app">📂 Code</a>
+    </td>
+    <td width="50%" valign="top">
+      <b>MindMap</b><br>
+      A visual idea-mapping tool with a drag-and-drop, node-based canvas.<br>
+      <sub>React · TypeScript · React Flow</sub><br>
+      <a href="https://mindmap-self.vercel.app/">🔗 Live</a> · <a href="https://github.com/AryaVispute/Mindmap">📂 Code</a>
+    </td>
+  </tr>
+</table>
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=AryaVispute&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+→ More on my portfolio: **[aryaaa.in](https://aryaaa.in)**
 
-## 🌱 Currently Learning
-- Agentic AI & AI Agents
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG) Systems
-- Cloud Computing & DevOps
-- Scalable Full-Stack Architectures
+### Tech stack
 
-## 🤝 Open To
-- Software Engineering Internships
-- Full-Stack Development Roles
-- UI/UX Design Opportunities
-- AI/ML Projects
-- Research Collaborations
+<sub><b>AI/ML</b></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn&theme=light" height="40" alt="Python, PyTorch, scikit-learn">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/huggingface-dark.svg">
+  <img src="assets/huggingface-light.svg" height="40" alt="Hugging Face">
+</picture>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<sub><b>Frontend</b></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=dark">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css,figma&theme=light" height="40" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS, Figma">
+</picture>
+
+<sub><b>Backend &amp; data</b></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=dark">
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,postgres,supabase,mongodb&theme=light" height="40" alt="FastAPI, Node.js, Express, PostgreSQL, Supabase, MongoDB">
+</picture>
+
+<sub><b>Cloud &amp; tools</b></sub><br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=dark">
+  <img src="https://skillicons.dev/icons?i=aws,docker,git,githubactions,vercel&theme=light" height="40" alt="AWS, Docker, Git, GitHub Actions, Vercel">
+</picture>
+
+### GitHub stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="49%" alt="GitHub stats for AryaVispute: public repos, commits, languages used and year joined">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/langs-dark.svg">
+  <img src="assets/langs-light.svg" width="49%" alt="Top languages across AryaVispute's public repos">
+</picture>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signoff-dark.svg">
+  <img src="assets/signoff-light.svg" height="40" alt="thanks for stopping by ✏️">
+</picture>
+<br>
+<img src="https://komarev.com/ghpvc/?username=AryaVispute&color=1f2a44&style=flat&label=profile+views" alt="Profile views">
+
+</div>
